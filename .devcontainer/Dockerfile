@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/javascript-node:24
+FROM mcr.microsoft.com/devcontainers/javascript-node:26
 
 # CSP 違反・アクセシビリティ・Core Web Vitals をヘッドレスブラウザで検証するため。
 # fonts-noto-cjk はスクリーンショットで日本語を描画するために必要
