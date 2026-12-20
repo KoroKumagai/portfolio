@@ -13,7 +13,7 @@ The site prioritizes content, information design, accessibility (WCAG 2.2 AA), a
 
 ## Getting Started
 
-Requirements: Node.js 24 (LTS) and npm.
+Requirements: Node.js 26 (LTS) and npm.
 
 ```bash
 npm install
